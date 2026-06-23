@@ -1,0 +1,30 @@
+# Unreal generated folders
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio / IDE
+.vs/
+*.sln
+*.VC.db
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.userprefs
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Packaged builds
+*.exe
+*.dll
+*.pak
+*.log
+
+# World Partition / UE5 streaming data
+Content/__ExternalActors__/
+Content/__ExternalObjects__/
